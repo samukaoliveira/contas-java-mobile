@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Contas</string>
+    <string name="select_entry">Selecionar</string>
+    <string name="include_pending">Incluir despesas pendentes</string>
+    <plurals name="bulk_actions">
+        <item quantity="one">Ações em %d selecionado</item>
+        <item quantity="other">Ações em %d selecionados</item>
+    </plurals>
+</resources>
