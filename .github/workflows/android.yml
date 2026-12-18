@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Verify Angular assets
+        run: sha256sum -c web.sha256
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -24,8 +26,12 @@ jobs:
           yes | "$sdkmanager" --licenses >/dev/null || true
           "$sdkmanager" "platforms;android-35" "build-tools;35.0.0"
       - name: Test and build
-        run: ./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
+        run: ./gradlew :app:testDebugUnitTest :app:lintDebug :app:lintPilot :app:assembleDebug :app:assemblePilot
       - uses: actions/upload-artifact@v4
         with:
           name: contas-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snfin-pilot-apk
+          path: app/build/outputs/apk/pilot/app-pilot.apk

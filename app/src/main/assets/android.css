@@ -1,0 +1,26 @@
+/* O layout, a paleta e os componentes vêm da folha de estilos do site. */
+.token-login { display: flex; margin: 8px auto 0; min-height: 40px; }
+.login-card .server-action { display: flex; margin: 4px auto 0; min-height: 40px; }
+.session-actions .server-action { min-height: 40px; white-space: nowrap; }
+body:has(.modal-backdrop) { overflow: hidden; }
+.modal-panel { overscroll-behavior: contain; }
+.main-nav, .table-scroll { overscroll-behavior-x: contain; }
+@media (max-width: 600px) {
+  .main-nav button { flex-shrink: 0; }
+  .row-icon, .close-modal, .icon-button { min-height: 40px; min-width: 40px; }
+  .logout-button, .space-picker select, .modal-panel button, .modal-panel label select,
+  .modal-panel label input:not([type=checkbox]) { min-height: 40px; }
+  .modal-panel, .filter-grid > *, .summary-card, .ledger-card-main > div { min-width: 0; }
+  .modal-panel { max-height: 94dvh; }
+  .modal-panel input, .modal-panel select, .filter-grid input, .filter-grid select { max-width: 100%; }
+  .summary-card > strong, .ledger-card-main strong, .invoice-meta span { overflow-wrap: anywhere; }
+  .invoice-actions, .ledger-actions, .modal-footer { flex-wrap: wrap; }
+  .login-form input, .modal-grid label input, .modal-grid label select,
+  .modal-grid label textarea { font-size: 14px; }
+}
+@media (max-width: 370px) {
+  .topbar { padding-inline: 10px; }
+  .brand, .brand img { width: 96px; }
+  .space-picker select { max-width: 96px; }
+  .session-actions { gap: 4px; }
+}

@@ -97,6 +97,7 @@ public class MainActivity extends Activity {
                 connect(base, token, "", form.checked("remember"));
             } catch (RuntimeException e) { error(e); }
         }));
+        ui.add(root, ui.button("Voltar ao SNFin", false, this::finish));
         mount(sv);
     }
     private void connect(String base, String token, String space, boolean save) {

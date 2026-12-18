@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Contas</string>
+    <string name="app_name">SNFin</string>
     <string name="select_entry">Selecionar</string>
     <string name="include_pending">Incluir despesas pendentes</string>
     <plurals name="bulk_actions">
